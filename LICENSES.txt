@@ -5,4 +5,5 @@ fflate 0.8.2 (MIT) - Arjun Barrett
 Overpass and Manjari typefaces (SIL Open Font License 1.1)
 People and their recorded motions: Microsoft Rocketbox Avatar Library (MIT)
 Trees: made with EZ-Tree by Daniel Greenheck (MIT)
-Photographed surfaces: Poly Haven, ambientCG, cgbookcase (CC0, public domain)
+Beach and sport motions: recorded by the Carnegie Mellon University Graphics Lab (mocap.cs.cmu.edu), converted by Bruce Hahne
+Photographed surfaces: Poly Haven, ambientCG, cgbookcase, ShareTextures (CC0, public domain)
