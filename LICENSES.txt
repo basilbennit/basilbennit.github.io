@@ -7,3 +7,4 @@ People and their recorded motions: Microsoft Rocketbox Avatar Library (MIT)
 Trees: made with EZ-Tree by Daniel Greenheck (MIT)
 Beach and sport motions: recorded by the Carnegie Mellon University Graphics Lab (mocap.cs.cmu.edu), converted by Bruce Hahne
 Photographed surfaces: Poly Haven, ambientCG, cgbookcase, ShareTextures (CC0, public domain)
+Porsche: made from the 3D model "Manthey Porsche 911 GT3 RS" by yarifmx / HYPR:IMPS 3D (Sketchfab, CC BY 4.0), changed
